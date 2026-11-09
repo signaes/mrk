@@ -2,6 +2,7 @@
 name = "mrk"
 version = "0.10.1"
 edition = "2024"
+rust-version = "1.99.1"
 description = "A minimal markup builder library"
 authors = ["Thiago Oliveira <thiago@signaes.com>"]
 license = "MIT"
