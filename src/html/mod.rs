@@ -4,7 +4,7 @@
 //!
 //! ```toml
 //! [dependencies]
-//! mrk = { version = "0.11.0", features = ["html"] }
+//! mrk = { version = "0.11.1", features = ["html"] }
 //! ```
 //!
 //! ## Quick start

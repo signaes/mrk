@@ -4,6 +4,9 @@ set -eu
 
 cargo fmt --all -- --check
 cargo clippy --workspace --all-targets --all-features -- -D warnings
+cargo clippy --workspace --all-targets --no-default-features -- -D warnings
+cargo clippy --workspace --all-targets --no-default-features --features html -- -D warnings
+cargo clippy --workspace --all-targets --no-default-features --features svg -- -D warnings
 cargo test --workspace --all-features
 cargo test --workspace --no-default-features
 cargo test --workspace --no-default-features --features html

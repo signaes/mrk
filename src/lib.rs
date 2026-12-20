@@ -13,7 +13,7 @@
 //!
 //! ```toml
 //! [dependencies]
-//! mrk = "0.11.0"            # data model + rendering
+//! mrk = "0.11.1"            # data model + rendering
 //! ```
 //!
 //! ### Available features
@@ -43,6 +43,7 @@
 mod attributes;
 mod constants;
 mod element;
+#[cfg(any(feature = "html", feature = "svg"))]
 mod element_macros;
 mod macros;
 mod markup;

@@ -92,6 +92,7 @@ macro_rules! __emitted_custom_method {
 pub(crate) use __emitted_custom_method;
 
 /// Generates one element-specific boolean attribute setter.
+#[cfg(feature = "html")]
 macro_rules! __emitted_bool_method {
     ($method:ident, $attr:literal, $doc:expr) => {
         #[doc = $doc]
@@ -100,6 +101,7 @@ macro_rules! __emitted_bool_method {
         }
     };
 }
+#[cfg(feature = "html")]
 pub(crate) use __emitted_bool_method;
 
 /// Generates a list of attribute setters from `method(attr, doc)` pairs.
@@ -114,6 +116,7 @@ pub(crate) use __attr_methods;
 
 /// Adds no-argument boolean attribute setters to an existing typed element
 /// wrapper. Use after `define_html_element!`.
+#[cfg(feature = "html")]
 macro_rules! add_bool_methods {
     ($name:ident, $($method:ident($attr:literal, $doc:expr)),+ $(,)?) => {
         impl $name {
@@ -123,6 +126,7 @@ macro_rules! add_bool_methods {
         }
     };
 }
+#[cfg(feature = "html")]
 pub(crate) use add_bool_methods;
 
 /// Generates `From` and `Renderable` impls.
@@ -263,6 +267,7 @@ macro_rules! __aria_all_methods {
 pub(crate) use __aria_all_methods;
 
 /// Generates only the `aria-hidden` setter.
+#[cfg(feature = "html")]
 macro_rules! __aria_hidden_methods {
     () => {
         $crate::element_macros::__emitted_custom_method!(
@@ -272,6 +277,7 @@ macro_rules! __aria_hidden_methods {
         );
     };
 }
+#[cfg(feature = "html")]
 pub(crate) use __aria_hidden_methods;
 
 /// Generates a free factory function for a typed element wrapper.
