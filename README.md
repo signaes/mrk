@@ -4,9 +4,9 @@ A minimal markup builder library for Rust.
 
 `mrk` provides a fluent, type-safe API for building structured markup
 trees. Compose elements with `el`, attach attributes with `attr`, and
-build children lists with the `nodes!` macro. Layer on opt-in features
-for declarative `html!` / `svg!` markup — without external dependencies
-and with zero macros left enabled by default.
+build children lists with the always-available `nodes!` macro. Layer on
+opt-in features for declarative `html!` / `svg!` markup — without
+external dependencies.
 
 `mrk` is the data-model crate in a small ecosystem:
 
@@ -26,13 +26,13 @@ macros and typed tag factories):
 
 ```toml
 [dependencies]
-mrk = { version = "0.10.1", features = ["html"] }
+mrk = { version = "0.11.0", features = ["html"] }
 ```
 
 Combine features freely:
 
 ```toml
-mrk = { version = "0.10.1", features = ["html", "svg"] }
+mrk = { version = "0.11.0", features = ["html", "svg"] }
 ```
 
 ## Quick start
@@ -73,8 +73,8 @@ declarative macros and typed tag factories on top.
 
 With the `html` feature, the `html!` macro builds `Element` trees with
 markup-like syntax. Tag names resolve to the `html` module's factory
-functions; attribute keys may contain dashes; values must be string
-literals.
+functions; attribute keys may contain dashes; values are string literals
+or `{ expr }` interpolations.
 
 ```rust
 use mrk::*;
@@ -185,21 +185,22 @@ assert_eq!(tree.name, "custom-tag");
 
 ## Direct construction
 
-All struct fields are public. You can construct directly via struct literals:
+The core `Element` and `Attribute` fields are public, so you can construct
+directly via struct literals. Typed wrappers keep their inner `Element`
+private and convert through `From`:
 
 ```rust
 use mrk::*;
-use std::borrow::Cow;
 
 let div = Element {
-    name: Cow::Borrowed("div"),
+    name: TagName::from("div"),
     attributes: vec![attr("class").value("container")],
     children: vec![],
 };
 
 let a = Attribute {
-    key: Cow::Borrowed("href"),
-    attr: AttributeType::KeyValue(Cow::Borrowed("href"), Cow::Borrowed("/")),
+    key: AttributeName::from("href"),
+    attr: AttributeType::KeyValue(AttributeValue::from("/")),
 };
 ```
 
@@ -237,6 +238,27 @@ assert_eq!(render(Greeting("world")), "<p>Hello, world!</p>");
 ## License
 
 Licensed under the [MIT License](LICENSE-MIT).
+
+## Migration from 0.10
+
+`mrk` 0.11.0 is a breaking release. The core markup API is unchanged in
+spirit, but the data model is now strongly typed and several previously
+implicit details are explicit:
+
+- `Element.name` is a `TagName`, `Attribute.key` is an `AttributeName`, and
+  `AttributeType::KeyValue` stores only an `AttributeValue` (the key lives
+  once on `Attribute`).
+- Typed wrappers (`html::*`, `svg::*`) keep their inner `Element` private;
+  convert with `From`/`Into` or render directly.
+- `Display` impls for `Element`, `Node`, and `Attribute` were removed. Use
+  `Renderable::render` (or `.render()`) for markup and `Debug` for a struct
+  repr.
+- Typed attribute setters accept `impl Into<AttributeValue>` (literals,
+  `String`, `Cow`), and the `all` tier now exposes the full 48-attribute
+  ARIA set.
+- The broken `HtmlInput::datalist` alias was removed; use `list` for the
+  standard `list` attribute.
+- `SvgAnimateMotion::rotate_count` was renamed to `rotate`.
 
 ## Migration from 0.9
 
