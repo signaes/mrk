@@ -13,7 +13,7 @@
 //!
 //! ```toml
 //! [dependencies]
-//! mrk = "0.10.1"            # data model + rendering
+//! mrk = "0.11.0"            # data model + rendering
 //! ```
 //!
 //! ### Available features
@@ -24,12 +24,15 @@
 //! | `html`        | 114 HTML tag factories, `html!` macro, void elements, escaping |
 //! | `svg`         | 67 SVG 2 tag factories, `svg!` macro             |
 //!
-//! For templated components see the
-//! [`mrk_components`](https://crates.io/crates/mrk-components) crate;
-//! for the `.mrk` wire format codec, see the
-//! [`mrk_ir`](https://crates.io/crates/mrk-ir) crate.
+//! For type-safe CSS authoring see the
+//! [`mrk_css`](https://crates.io/crates/mrk-css) crate; for templated
+//! components see [`mrk_components`](https://crates.io/crates/mrk-components);
+//! for the `.mrk` wire format codec see
+//! [`mrk_ir`](https://crates.io/crates/mrk-ir).
 
 #![deny(missing_docs)]
+#![forbid(unsafe_code)]
+#![deny(clippy::unwrap_used, clippy::expect_used)]
 #![cfg_attr(docsrs, feature(doc_cfg))]
 // The markup macros recognize structure with token-munching helper
 // macros that cost one recursion frame per token; lift the default
@@ -39,15 +42,18 @@
 
 mod attributes;
 mod constants;
-mod display;
 mod element;
+mod element_macros;
 mod macros;
+mod markup;
+mod names;
 mod node;
 mod render_core;
 mod renderable;
 
 pub use attributes::{Attribute, AttributeType, attr};
 pub use element::{Element, el};
+pub use names::{AttributeName, AttributeValue, TagName};
 pub use node::Node;
 pub use renderable::{Renderable, render};
 

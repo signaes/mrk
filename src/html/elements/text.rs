@@ -2,11 +2,19 @@
 
 use super::macros::{add_bool_methods, define_html_element, factory};
 
-define_html_element!(HtmlA, "a", all,
-    href(r#"URL the link points to.
+define_html_element!(
+    HtmlA,
+    "a",
+    all,
+    href(
+        "href",
+        r#"URL the link points to.
 
-If absent, the `<a>` element is a placeholder hyperlink; it does not navigate. May be a relative URL, an absolute URL, a fragment identifier (`#id`), or a `mailto:`/`tel:`/etc. URL."#),
-    target(r#"Browsing context for the linked resource.
+If absent, the `<a>` element is a placeholder hyperlink; it does not navigate. May be a relative URL, an absolute URL, a fragment identifier (`#id`), or a `mailto:`/`tel:`/etc. URL."#
+    ),
+    target(
+        "target",
+        r#"Browsing context for the linked resource.
 
 One of:
 - `_self` (default)
@@ -15,8 +23,11 @@ One of:
 - `_top`
 - a navigable target name
 
-`target="_blank"` on user-supplied links is a tabnabbing risk; pair it with `rel="noopener noreferrer"`."#),
-    rel(r#"Relationship between the current document and the linked resource.
+`target="_blank"` on user-supplied links is a tabnabbing risk; pair it with `rel="noopener noreferrer"`."#
+    ),
+    rel(
+        "rel",
+        r#"Relationship between the current document and the linked resource.
 
 A space-separated list of link types. Common values:
 - `alternate`
@@ -33,17 +44,29 @@ A space-separated list of link types. Common values:
 - `search`
 - `tag`
 
-`noopener` and `noreferrer` are recommended for `target="_blank"`."#),
-    hreflang(r#"Language of the linked resource as a BCP 47 language tag (e.g. `en`, `en-US`).
+`noopener` and `noreferrer` are recommended for `target="_blank"`."#
+    ),
+    hreflang(
+        "hreflang",
+        r#"Language of the linked resource as a BCP 47 language tag (e.g. `en`, `en-US`).
 
-For use with the `hreflang` hint; user agents may use it for accessibility or rendering decisions."#),
-    type_attr(r#"Hint for the MIME type of the linked resource (e.g. `text/html`, `application/pdf`).
+For use with the `hreflang` hint; user agents may use it for accessibility or rendering decisions."#
+    ),
+    type_attr(
+        "type",
+        r#"Hint for the MIME type of the linked resource (e.g. `text/html`, `application/pdf`).
 
-User agents may use this to skip fetching a resource that they know they cannot handle. Not a definitive statement of the resource's type."#),
-    ping(r#"Space-separated list of URLs to ping with a `POST` request when the link is followed.
+User agents may use this to skip fetching a resource that they know they cannot handle. Not a definitive statement of the resource's type."#
+    ),
+    ping(
+        "ping",
+        r#"Space-separated list of URLs to ping with a `POST` request when the link is followed.
 
-Used for click-through tracking. Pings are sent in the background, do not block navigation, and are subject to referrer policy."#),
-    referrerpolicy(r#"Referrer policy for the request.
+Used for click-through tracking. Pings are sent in the background, do not block navigation, and are subject to referrer policy."#
+    ),
+    referrerpolicy(
+        "referrerpolicy",
+        r#"Referrer policy for the request.
 
 One of:
 - `no-referrer`
@@ -53,30 +76,67 @@ One of:
 - `strict-origin`
 - `origin-when-cross-origin`
 - `strict-origin-when-cross-origin`
-- `unsafe-url`"#));
-add_bool_methods!(HtmlA,
-    download(r#"If present, the linked resource is downloaded instead of navigated to. The value, if provided, suggests the filename.
+- `unsafe-url`"#
+    )
+);
+add_bool_methods!(
+    HtmlA,
+    download(
+        "download",
+        r#"If present, the linked resource is downloaded instead of navigated to. The value, if provided, suggests the filename.
 
-This is a boolean attribute. In HTML, presence is sufficient; the value is conventionally an empty string or `"true"`. Same-origin URLs are required for non-empty filenames; cross-origin downloads are typically ignored by browsers."#));
+This is a boolean attribute. In HTML, presence is sufficient; the value is conventionally an empty string or `"true"`. Same-origin URLs are required for non-empty filenames; cross-origin downloads are typically ignored by browsers."#
+    )
+);
 define_html_element!(HtmlEm, "em", all);
 define_html_element!(HtmlStrong, "strong", all);
 define_html_element!(HtmlSmall, "small", all);
 define_html_element!(HtmlS, "s", all);
 define_html_element!(HtmlCite, "cite", all);
-define_html_element!(HtmlQ, "q", all, cite(r#"URL of the source being quoted or referenced.
+define_html_element!(
+    HtmlQ,
+    "q",
+    all,
+    cite(
+        "cite",
+        r#"URL of the source being quoted or referenced.
 
-A citation for the quotation, exposed to assistive technologies and used by browsers to offer a "go to citation" affordance."#));
+A citation for the quotation, exposed to assistive technologies and used by browsers to offer a "go to citation" affordance."#
+    )
+);
 define_html_element!(HtmlDfn, "dfn", all);
-define_html_element!(HtmlAbbr, "abbr", all, title_attr(r#"Full expansion of the abbreviation.
+define_html_element!(
+    HtmlAbbr,
+    "abbr",
+    all,
+    title_attr(
+        "title",
+        r#"Full expansion of the abbreviation.
 
-A human-readable expansion of the term. Optional; if absent, the abbreviation is expanded only when explicitly defined (e.g. by a surrounding `<dfn>`)."#));
+A human-readable expansion of the term. Optional; if absent, the abbreviation is expanded only when explicitly defined (e.g. by a surrounding `<dfn>`)."#
+    )
+);
 define_html_element!(HtmlRuby, "ruby", all);
 define_html_element!(HtmlRt, "rt", all);
 define_html_element!(HtmlRp, "rp", all);
-define_html_element!(HtmlData, "data", all, value(r#"Machine-readable equivalent of the element's contents.
+define_html_element!(
+    HtmlData,
+    "data",
+    all,
+    value(
+        "value",
+        r#"Machine-readable equivalent of the element's contents.
 
-A string that the script or application can read from the `value` IDL property. The visible text is the element's child content."#));
-define_html_element!(HtmlTime, "time", all, datetime(r#"Machine-readable equivalent of the element's contents, as a global date or global date-time string.
+A string that the script or application can read from the `value` IDL property. The visible text is the element's child content."#
+    )
+);
+define_html_element!(
+    HtmlTime,
+    "time",
+    all,
+    datetime(
+        "datetime",
+        r#"Machine-readable equivalent of the element's contents, as a global date or global date-time string.
 
 Valid forms include:
 - A valid date string (e.g. `2025-01-15`)
@@ -86,7 +146,9 @@ Valid forms include:
 - A valid duration string (e.g. `P3DT4H`)
 - A week string (e.g. `2025-W03`)
 
-If absent, the element's text content is parsed instead."#));
+If absent, the element's text content is parsed instead."#
+    )
+);
 define_html_element!(HtmlCode, "code", all);
 define_html_element!(HtmlVar, "var", all);
 define_html_element!(HtmlSamp, "samp", all);
@@ -221,165 +283,4 @@ factory!(
 );
 
 #[cfg(test)]
-mod tests {
-    use super::*;
-
-    #[test]
-    fn a_attrs() {
-        assert_eq!(a().href("/page").render(), r#"<a href="/page"></a>"#);
-        assert_eq!(a().target("_blank").render(), r#"<a target="_blank"></a>"#);
-        assert_eq!(a().rel("noopener").render(), r#"<a rel="noopener"></a>"#);
-        assert_eq!(a().hreflang("en").render(), r#"<a hreflang="en"></a>"#);
-        assert_eq!(a().type_attr("text/html").render(), r#"<a type="text/html"></a>"#);
-        assert_eq!(a().ping("/track").render(), r#"<a ping="/track"></a>"#);
-        assert_eq!(a().referrerpolicy("no-referrer").render(), r#"<a referrerpolicy="no-referrer"></a>"#);
-    }
-
-    #[test]
-    fn a_boolean_attrs_table() {
-        let cases = [("download", a().download().render(), r#"<a download></a>"#)];
-        for (name, actual, expected) in cases {
-            assert_eq!(actual, expected, "case: {name}");
-        }
-    }
-
-    #[test]
-    fn em_element() {
-        assert_eq!(em().render(), "<em></em>");
-    }
-
-    #[test]
-    fn strong_element() {
-        assert_eq!(strong().render(), "<strong></strong>");
-    }
-
-    #[test]
-    fn small_element() {
-        assert_eq!(small().render(), "<small></small>");
-    }
-
-    #[test]
-    fn s_element() {
-        assert_eq!(s().render(), "<s></s>");
-    }
-
-    #[test]
-    fn cite_element() {
-        assert_eq!(cite().render(), "<cite></cite>");
-    }
-
-    #[test]
-    fn q_attrs() {
-        assert_eq!(q().cite("http://example.com").render(), r#"<q cite="http://example.com"></q>"#);
-    }
-
-    #[test]
-    fn dfn_element() {
-        assert_eq!(dfn().render(), "<dfn></dfn>");
-    }
-
-    #[test]
-    fn abbr_attrs() {
-        assert_eq!(abbr().title_attr("HyperText Markup Language").render(), r#"<abbr title="HyperText Markup Language"></abbr>"#);
-    }
-
-    #[test]
-    fn ruby_element() {
-        assert_eq!(ruby().render(), "<ruby></ruby>");
-    }
-
-    #[test]
-    fn rt_element() {
-        assert_eq!(rt().render(), "<rt></rt>");
-    }
-
-    #[test]
-    fn rp_element() {
-        assert_eq!(rp().render(), "<rp></rp>");
-    }
-
-    #[test]
-    fn data_attrs() {
-        assert_eq!(data().value("123").render(), r#"<data value="123"></data>"#);
-    }
-
-    #[test]
-    fn time_attrs() {
-        assert_eq!(time().datetime("2024-01-01").render(), r#"<time datetime="2024-01-01"></time>"#);
-    }
-
-    #[test]
-    fn code_element() {
-        assert_eq!(code().render(), "<code></code>");
-    }
-
-    #[test]
-    fn var_element() {
-        assert_eq!(var().render(), "<var></var>");
-    }
-
-    #[test]
-    fn samp_element() {
-        assert_eq!(samp().render(), "<samp></samp>");
-    }
-
-    #[test]
-    fn kbd_element() {
-        assert_eq!(kbd().render(), "<kbd></kbd>");
-    }
-
-    #[test]
-    fn sub_element() {
-        assert_eq!(sub().render(), "<sub></sub>");
-    }
-
-    #[test]
-    fn sup_element() {
-        assert_eq!(sup().render(), "<sup></sup>");
-    }
-
-    #[test]
-    fn i_element() {
-        assert_eq!(i().render(), "<i></i>");
-    }
-
-    #[test]
-    fn b_element() {
-        assert_eq!(b().render(), "<b></b>");
-    }
-
-    #[test]
-    fn u_element() {
-        assert_eq!(u().render(), "<u></u>");
-    }
-
-    #[test]
-    fn mark_element() {
-        assert_eq!(mark().render(), "<mark></mark>");
-    }
-
-    #[test]
-    fn bdi_element() {
-        assert_eq!(bdi().render(), "<bdi></bdi>");
-    }
-
-    #[test]
-    fn bdo_element() {
-        assert_eq!(bdo().render(), "<bdo></bdo>");
-    }
-
-    #[test]
-    fn span_element() {
-        assert_eq!(span().render(), "<span></span>");
-    }
-
-    #[test]
-    fn br_element() {
-        assert_eq!(br().render(), "<br>");
-    }
-
-    #[test]
-    fn wbr_element() {
-        assert_eq!(wbr().render(), "<wbr>");
-    }
-}
+mod tests;

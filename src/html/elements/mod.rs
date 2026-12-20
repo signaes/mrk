@@ -7,21 +7,24 @@
 //! Use the free factory functions ([`div`], [`a`], etc.) to construct
 //! elements, then chain attribute setters and children.
 //!
-//! Attribute name conversion rules:
-//!
-//! - `_attr` suffix is stripped (`for_attr` → `for`, `type_attr` → `type`)
-//! - remaining `_` becomes `-` (`view_box` → `view-box`, `http_equiv` → `http-equiv`)
+//! Each element definition declares its method identifiers and explicit
+//! HTML attribute names side by side (for example `type_attr("type", ...)`,
+//! `for_attr("for", ...)`, `http_equiv("http-equiv", ...)`,
+//! `view_box("viewBox", ...)`). There is no implicit name conversion table;
+//! The method identifier may carry an `_attr` suffix where needed to avoid a
+//! Rust keyword or an existing method/global name (for example `type_attr`,
+//! `for_attr`, `title_attr`).
 //!
 //! [`Element`]: crate::element::Element
 
-mod macros;
 mod document;
 mod edit;
 mod embedded;
-mod forms;
 mod foreign;
+mod forms;
 mod grouping;
 mod interactive;
+mod macros;
 mod sections;
 mod tables;
 mod text;
@@ -29,10 +32,13 @@ mod text;
 pub use document::*;
 pub use edit::*;
 pub use embedded::*;
-pub use forms::*;
 pub use foreign::*;
+pub use forms::*;
 pub use grouping::*;
 pub use interactive::*;
 pub use sections::*;
 pub use tables::*;
 pub use text::*;
+
+#[cfg(test)]
+mod tests;

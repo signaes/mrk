@@ -19,7 +19,6 @@ use std::borrow::Cow;
 /// Unevaluated template expressions live in the companion
 /// `mrk-components` crate, which builds on this type.
 #[derive(Debug, Clone, PartialEq, Eq)]
-#[allow(unused)]
 pub enum Node {
     /// Escaped text content. Special HTML chars (`<`, `>`, `&`, `"`) are
     /// replaced with their entity equivalents when rendered.
@@ -57,86 +56,4 @@ impl From<Element> for Node {
 }
 
 #[cfg(test)]
-mod tests {
-    use super::*;
-    use crate::element::el;
-
-    #[test]
-    fn from_str_creates_borrowed_text() {
-        let n: Node = "hello".into();
-        let debug = format!("{:?}", n);
-        assert!(debug.contains("Text"));
-        assert!(debug.contains("hello"));
-    }
-
-    #[test]
-    fn from_string_creates_owned_text() {
-        let owned = String::from("dynamic");
-        let n: Node = owned.into();
-        let debug = format!("{:?}", n);
-        assert!(debug.contains("Text"));
-        assert!(debug.contains("dynamic"));
-    }
-
-    #[test]
-    fn from_cow_borrowed_text() {
-        let borrowed: Cow<'static, str> = Cow::Borrowed("static");
-        let n: Node = borrowed.into();
-        let debug = format!("{:?}", n);
-        assert!(debug.contains("Text"));
-        assert!(debug.contains("static"));
-    }
-
-    #[test]
-    fn from_cow_owned_text() {
-        let owned: Cow<'static, str> = Cow::Owned(String::from("owned-cow"));
-        let n: Node = owned.into();
-        let debug = format!("{:?}", n);
-        assert!(debug.contains("Text"));
-        assert!(debug.contains("owned-cow"));
-    }
-
-    #[test]
-    fn from_element() {
-        let e = el("div");
-        let n: Node = e.into();
-        let debug = format!("{:?}", n);
-        assert!(debug.contains("Element"));
-    }
-
-    #[test]
-    fn debug_format() {
-        let n: Node = "hello".into();
-        let _ = format!("{:?}", n);
-    }
-
-    /// `Display`-based tests for `Node`: `Display` produces the
-    /// derived `Debug` repr.
-    mod display_tests {
-        use super::*;
-
-        #[test]
-        fn to_string_text() {
-            let n: Node = "hello".into();
-            let s = format!("{}", n);
-            assert!(s.contains("Text"));
-            assert!(s.contains("hello"));
-        }
-
-        #[test]
-        fn to_string_raw() {
-            let n = Node::Raw("<br/>".into());
-            let s = format!("{}", n);
-            assert!(s.contains("Raw"));
-            assert!(s.contains("<br/>"));
-        }
-
-        #[test]
-        fn to_string_element() {
-            let n: Node = el("div").into();
-            let s = format!("{}", n);
-            assert!(s.contains("Element"));
-            assert!(s.contains("div"));
-        }
-    }
-}
+mod tests;

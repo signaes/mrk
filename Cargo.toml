@@ -1,6 +1,6 @@
 [package]
 name = "mrk"
-version = "0.10.1"
+version = "0.11.0"
 edition = "2024"
 rust-version = "1.99.1"
 description = "A minimal markup builder library"
@@ -24,3 +24,6 @@ svg = []
 
 [package.metadata.docs.rs]
 features = ["html", "svg"]
+
+[workspace]
+resolver = "3"

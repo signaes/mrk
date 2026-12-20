@@ -7,26 +7,25 @@
 //! Use the free factory functions ([`circle`], [`rect`], etc.) to
 //! construct elements, then chain attribute setters and children.
 //!
-//! Attribute name conversion rules (matching the HTML macro):
+//! Each element definition declares its method identifiers and explicit
+//! SVG attribute names side by side (for example `view_box("viewBox", ...)`,
+//! `preserve_aspect_ratio("preserveAspectRatio", ...)`,
+//! `stroke_width("stroke-width", ...)`). There is no implicit name
+//! conversion table; `_attr` is only a suffix used when the method name
+//! would collide with a Rust keyword or another method.
 //!
-//! - `_attr` suffix is stripped (`type_attr` → `type`)
-//! - remaining `_` becomes `-` for hyphenated names
-//! - explicit overrides exist for `camelCase` SVG-specific attributes:
-//!   `view_box` → `viewBox`, `preserve_aspect_ratio` → `preserveAspectRatio`,
-//!   `gradient_transform` → `gradientTransform`, etc.
-//!
-//! Every wrapper is generated with full ARIA support (the `all` tier)
-//! plus all common globals and event handlers, per SVG 2.
+//! Every wrapper is generated with the full ARIA set plus all common
+//! globals and event handlers, per SVG 2.
 //!
 //! [`Element`]: crate::element::Element
 
-mod macros;
 mod animation;
 mod container;
 mod descriptive;
 mod filter;
 mod font;
 mod gradient;
+mod macros;
 mod mask;
 mod pattern_;
 mod shapes;
@@ -42,3 +41,6 @@ pub use mask::*;
 pub use pattern_::*;
 pub use shapes::*;
 pub use text::*;
+
+#[cfg(test)]
+mod tests;
