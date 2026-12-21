@@ -121,25 +121,30 @@ One of `duplicate`, `wrap`, `none` (default)."#
 
 factory!(
     /// Create a new [`SvgFeBlend`] element (`<feBlend>`).
-    fe_blend, SvgFeBlend
+    fe_blend,
+    SvgFeBlend
 );
 
 factory!(
     /// Create a new [`SvgFeColorMatrix`] element (`<feColorMatrix>`).
-    fe_color_matrix, SvgFeColorMatrix
+    fe_color_matrix,
+    SvgFeColorMatrix
 );
 
 factory!(
     /// Create a new [`SvgFeComponentTransfer`] element (`<feComponentTransfer>`).
-    fe_component_transfer, SvgFeComponentTransfer
+    fe_component_transfer,
+    SvgFeComponentTransfer
 );
 
 factory!(
     /// Create a new [`SvgFeComposite`] element (`<feComposite>`).
-    fe_composite, SvgFeComposite
+    fe_composite,
+    SvgFeComposite
 );
 
 factory!(
     /// Create a new [`SvgFeConvolveMatrix`] element (`<feConvolveMatrix>`).
-    fe_convolve_matrix, SvgFeConvolveMatrix
+    fe_convolve_matrix,
+    SvgFeConvolveMatrix
 );

@@ -122,10 +122,12 @@ This is a boolean attribute. In HTML, presence is sufficient; the value is conve
 
 factory!(
     /// Create a new [`HtmlMap`] element (`<map>`).
-    map, HtmlMap
+    map,
+    HtmlMap
 );
 
 factory!(
     /// Create a new [`HtmlArea`] element (`<area>`).
-    area, HtmlArea
+    area,
+    HtmlArea
 );

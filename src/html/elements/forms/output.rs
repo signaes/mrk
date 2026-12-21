@@ -84,15 +84,18 @@ Should lie within `min`..`max`. The user agent may style the gauge differently d
 
 factory!(
     /// Create a new [`HtmlOutput`] element (`<output>`).
-    output, HtmlOutput
+    output,
+    HtmlOutput
 );
 
 factory!(
     /// Create a new [`HtmlProgress`] element (`<progress>`).
-    progress, HtmlProgress
+    progress,
+    HtmlProgress
 );
 
 factory!(
     /// Create a new [`HtmlMeter`] element (`<meter>`).
-    meter, HtmlMeter
+    meter,
+    HtmlMeter
 );

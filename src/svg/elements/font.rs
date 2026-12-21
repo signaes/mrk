@@ -170,43 +170,53 @@ define_svg_element!(
 
 factory!(
     /// Create a new [`SvgFont`] element (`<font>`).
-    font, SvgFont
+    font,
+    SvgFont
 );
 factory!(
     /// Create a new [`SvgFontFace`] element (`<font-face>`).
-    font_face, SvgFontFace
+    font_face,
+    SvgFontFace
 );
 factory!(
     /// Create a new [`SvgFontFaceSrc`] element (`<font-face-src>`).
-    font_face_src, SvgFontFaceSrc
+    font_face_src,
+    SvgFontFaceSrc
 );
 factory!(
     /// Create a new [`SvgFontFaceUri`] element (`<font-face-uri>`).
-    font_face_uri, SvgFontFaceUri
+    font_face_uri,
+    SvgFontFaceUri
 );
 factory!(
     /// Create a new [`SvgFontFaceFormat`] element (`<font-face-format>`).
-    font_face_format, SvgFontFaceFormat
+    font_face_format,
+    SvgFontFaceFormat
 );
 factory!(
     /// Create a new [`SvgFontFaceName`] element (`<font-face-name>`).
-    font_face_name, SvgFontFaceName
+    font_face_name,
+    SvgFontFaceName
 );
 factory!(
     /// Create a new [`SvgMissingGlyph`] element (`<missing-glyph>`).
-    missing_glyph, SvgMissingGlyph
+    missing_glyph,
+    SvgMissingGlyph
 );
 factory!(
     /// Create a new [`SvgGlyph`] element (`<glyph>`).
-    glyph, SvgGlyph
+    glyph,
+    SvgGlyph
 );
 factory!(
     /// Create a new [`SvgHKern`] element (`<hkern>`).
-    hkern, SvgHKern
+    hkern,
+    SvgHKern
 );
 factory!(
     /// Create a new [`SvgVKern`] element (`<vkern>`).
-    vkern, SvgVKern
+    vkern,
+    SvgVKern
 );
 
 #[cfg(test)]

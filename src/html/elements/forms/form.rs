@@ -129,20 +129,24 @@ define_html_element!(HtmlLegend, "legend", all);
 
 factory!(
     /// Create a new [`HtmlForm`] element (`<form>`).
-    form, HtmlForm
+    form,
+    HtmlForm
 );
 
 factory!(
     /// Create a new [`HtmlLabel`] element (`<label>`).
-    label, HtmlLabel
+    label,
+    HtmlLabel
 );
 
 factory!(
     /// Create a new [`HtmlFieldset`] element (`<fieldset>`).
-    fieldset, HtmlFieldset
+    fieldset,
+    HtmlFieldset
 );
 
 factory!(
     /// Create a new [`HtmlLegend`] element (`<legend>`).
-    legend, HtmlLegend
+    legend,
+    HtmlLegend
 );

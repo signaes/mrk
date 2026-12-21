@@ -108,59 +108,73 @@ define_html_element!(HtmlDiv, "div", all);
 
 factory!(
     /// Create a new [`HtmlP`] element (`<p>`).
-    p, HtmlP
+    p,
+    HtmlP
 );
 factory!(
     /// Create a new [`HtmlHr`] element (`<hr>`).
-    hr, HtmlHr
+    hr,
+    HtmlHr
 );
 factory!(
     /// Create a new [`HtmlPre`] element (`<pre>`).
-    pre, HtmlPre
+    pre,
+    HtmlPre
 );
 factory!(
     /// Create a new [`HtmlBlockquote`] element (`<blockquote>`).
-    blockquote, HtmlBlockquote
+    blockquote,
+    HtmlBlockquote
 );
 factory!(
     /// Create a new [`HtmlOl`] element (`<ol>`).
-    ol, HtmlOl
+    ol,
+    HtmlOl
 );
 factory!(
     /// Create a new [`HtmlUl`] element (`<ul>`).
-    ul, HtmlUl
+    ul,
+    HtmlUl
 );
 factory!(
     /// Create a new [`HtmlMenu`] element (`<menu>`).
-    menu, HtmlMenu
+    menu,
+    HtmlMenu
 );
 factory!(
     /// Create a new [`HtmlLi`] element (`<li>`).
-    li, HtmlLi
+    li,
+    HtmlLi
 );
 factory!(
     /// Create a new [`HtmlDl`] element (`<dl>`).
-    dl, HtmlDl
+    dl,
+    HtmlDl
 );
 factory!(
     /// Create a new [`HtmlDt`] element (`<dt>`).
-    dt, HtmlDt
+    dt,
+    HtmlDt
 );
 factory!(
     /// Create a new [`HtmlDd`] element (`<dd>`).
-    dd, HtmlDd
+    dd,
+    HtmlDd
 );
 factory!(
     /// Create a new [`HtmlFigure`] element (`<figure>`).
-    figure, HtmlFigure
+    figure,
+    HtmlFigure
 );
 factory!(
     /// Create a new [`HtmlFigcaption`] element (`<figcaption>`).
-    figcaption, HtmlFigcaption
+    figcaption,
+    HtmlFigcaption
 );
 factory!(
     /// Create a new [`HtmlDiv`] element (`<div>`).
-    div, HtmlDiv
+    div,
+    HtmlDiv
 );
 
 #[cfg(test)]

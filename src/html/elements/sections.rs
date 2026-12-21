@@ -22,71 +22,88 @@ define_html_element!(HtmlHgroup, "hgroup", all);
 
 factory!(
     /// Create a new [`HtmlBody`] element (`<body>`).
-    body, HtmlBody
+    body,
+    HtmlBody
 );
 factory!(
     /// Create a new [`HtmlArticle`] element (`<article>`).
-    article, HtmlArticle
+    article,
+    HtmlArticle
 );
 factory!(
     /// Create a new [`HtmlSection`] element (`<section>`).
-    section, HtmlSection
+    section,
+    HtmlSection
 );
 factory!(
     /// Create a new [`HtmlNav`] element (`<nav>`).
-    nav, HtmlNav
+    nav,
+    HtmlNav
 );
 factory!(
     /// Create a new [`HtmlAside`] element (`<aside>`).
-    aside, HtmlAside
+    aside,
+    HtmlAside
 );
 factory!(
     /// Create a new [`HtmlH1`] element (`<h1>`).
-    h1, HtmlH1
+    h1,
+    HtmlH1
 );
 factory!(
     /// Create a new [`HtmlH2`] element (`<h2>`).
-    h2, HtmlH2
+    h2,
+    HtmlH2
 );
 factory!(
     /// Create a new [`HtmlH3`] element (`<h3>`).
-    h3, HtmlH3
+    h3,
+    HtmlH3
 );
 factory!(
     /// Create a new [`HtmlH4`] element (`<h4>`).
-    h4, HtmlH4
+    h4,
+    HtmlH4
 );
 factory!(
     /// Create a new [`HtmlH5`] element (`<h5>`).
-    h5, HtmlH5
+    h5,
+    HtmlH5
 );
 factory!(
     /// Create a new [`HtmlH6`] element (`<h6>`).
-    h6, HtmlH6
+    h6,
+    HtmlH6
 );
 factory!(
     /// Create a new [`HtmlHeader`] element (`<header>`).
-    header, HtmlHeader
+    header,
+    HtmlHeader
 );
 factory!(
     /// Create a new [`HtmlFooter`] element (`<footer>`).
-    footer, HtmlFooter
+    footer,
+    HtmlFooter
 );
 factory!(
     /// Create a new [`HtmlAddress`] element (`<address>`).
-    address, HtmlAddress
+    address,
+    HtmlAddress
 );
 factory!(
     /// Create a new [`HtmlMain`] element (`<main>`).
-    main, HtmlMain
+    main,
+    HtmlMain
 );
 factory!(
     /// Create a new [`HtmlSearch`] element (`<search>`).
-    search, HtmlSearch
+    search,
+    HtmlSearch
 );
 factory!(
     /// Create a new [`HtmlHgroup`] element (`<hgroup>`).
-    hgroup, HtmlHgroup
+    hgroup,
+    HtmlHgroup
 );
 
 #[cfg(test)]

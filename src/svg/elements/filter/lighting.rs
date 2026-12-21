@@ -71,25 +71,30 @@ define_svg_element!(
 
 factory!(
     /// Create a new [`SvgFeDiffuseLighting`] element (`<feDiffuseLighting>`).
-    fe_diffuse_lighting, SvgFeDiffuseLighting
+    fe_diffuse_lighting,
+    SvgFeDiffuseLighting
 );
 
 factory!(
     /// Create a new [`SvgFeDistantLight`] element (`<feDistantLight>`).
-    fe_distant_light, SvgFeDistantLight
+    fe_distant_light,
+    SvgFeDistantLight
 );
 
 factory!(
     /// Create a new [`SvgFePointLight`] element (`<fePointLight>`).
-    fe_point_light, SvgFePointLight
+    fe_point_light,
+    SvgFePointLight
 );
 
 factory!(
     /// Create a new [`SvgFeSpecularLighting`] element (`<feSpecularLighting>`).
-    fe_specular_lighting, SvgFeSpecularLighting
+    fe_specular_lighting,
+    SvgFeSpecularLighting
 );
 
 factory!(
     /// Create a new [`SvgFeSpotLight`] element (`<feSpotLight>`).
-    fe_spot_light, SvgFeSpotLight
+    fe_spot_light,
+    SvgFeSpotLight
 );

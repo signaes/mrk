@@ -36,11 +36,13 @@ One of `userSpaceOnUse` (default) or `objectBoundingBox`."#
 
 factory!(
     /// Create a new [`SvgMask`] element (`<mask>`).
-    mask, SvgMask
+    mask,
+    SvgMask
 );
 factory!(
     /// Create a new [`SvgClipPath`] element (`<clipPath>`).
-    clip_path, SvgClipPath
+    clip_path,
+    SvgClipPath
 );
 
 #[cfg(test)]

@@ -97,43 +97,53 @@ A short label, used in place of the cell's full content when the user agent cann
 
 factory!(
     /// Create a new [`HtmlTable`] element (`<table>`).
-    table, HtmlTable
+    table,
+    HtmlTable
 );
 factory!(
     /// Create a new [`HtmlCaption`] element (`<caption>`).
-    caption, HtmlCaption
+    caption,
+    HtmlCaption
 );
 factory!(
     /// Create a new [`HtmlColgroup`] element (`<colgroup>`).
-    colgroup, HtmlColgroup
+    colgroup,
+    HtmlColgroup
 );
 factory!(
     /// Create a new [`HtmlCol`] element (`<col>`).
-    col, HtmlCol
+    col,
+    HtmlCol
 );
 factory!(
     /// Create a new [`HtmlTbody`] element (`<tbody>`).
-    tbody, HtmlTbody
+    tbody,
+    HtmlTbody
 );
 factory!(
     /// Create a new [`HtmlThead`] element (`<thead>`).
-    thead, HtmlThead
+    thead,
+    HtmlThead
 );
 factory!(
     /// Create a new [`HtmlTfoot`] element (`<tfoot>`).
-    tfoot, HtmlTfoot
+    tfoot,
+    HtmlTfoot
 );
 factory!(
     /// Create a new [`HtmlTr`] element (`<tr>`).
-    tr, HtmlTr
+    tr,
+    HtmlTr
 );
 factory!(
     /// Create a new [`HtmlTd`] element (`<td>`).
-    td, HtmlTd
+    td,
+    HtmlTd
 );
 factory!(
     /// Create a new [`HtmlTh`] element (`<th>`).
-    th, HtmlTh
+    th,
+    HtmlTh
 );
 
 #[cfg(test)]

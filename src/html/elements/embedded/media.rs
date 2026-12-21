@@ -185,15 +185,18 @@ This is a boolean attribute. In HTML, presence is sufficient; the value is conve
 
 factory!(
     /// Create a new [`HtmlVideo`] element (`<video>`).
-    video, HtmlVideo
+    video,
+    HtmlVideo
 );
 
 factory!(
     /// Create a new [`HtmlAudio`] element (`<audio>`).
-    audio, HtmlAudio
+    audio,
+    HtmlAudio
 );
 
 factory!(
     /// Create a new [`HtmlTrack`] element (`<track>`).
-    track, HtmlTrack
+    track,
+    HtmlTrack
 );

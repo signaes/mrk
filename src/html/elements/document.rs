@@ -252,31 +252,38 @@ The element is render-blocking only when this attribute contains `render`."#
 
 factory!(
     /// Create a new [`HtmlHtml`] element (`<html>`).
-    html, HtmlHtml
+    html,
+    HtmlHtml
 );
 factory!(
     /// Create a new [`HtmlHead`] element (`<head>`).
-    head, HtmlHead
+    head,
+    HtmlHead
 );
 factory!(
     /// Create a new [`HtmlTitle`] element (`<title>`).
-    title, HtmlTitle
+    title,
+    HtmlTitle
 );
 factory!(
     /// Create a new [`HtmlBase`] element (`<base>`).
-    base, HtmlBase
+    base,
+    HtmlBase
 );
 factory!(
     /// Create a new [`HtmlLink`] element (`<link>`).
-    link, HtmlLink
+    link,
+    HtmlLink
 );
 factory!(
     /// Create a new [`HtmlMeta`] element (`<meta>`).
-    meta, HtmlMeta
+    meta,
+    HtmlMeta
 );
 factory!(
     /// Create a new [`HtmlStyle`] element (`<style>`).
-    style, HtmlStyle
+    style,
+    HtmlStyle
 );
 
 #[cfg(test)]

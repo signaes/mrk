@@ -118,31 +118,38 @@ define_svg_element!(
 
 factory!(
     /// Create a new [`SvgCircle`] element (`<circle>`).
-    circle, SvgCircle
+    circle,
+    SvgCircle
 );
 factory!(
     /// Create a new [`SvgEllipse`] element (`<ellipse>`).
-    ellipse, SvgEllipse
+    ellipse,
+    SvgEllipse
 );
 factory!(
     /// Create a new [`SvgLine`] element (`<line>`).
-    line, SvgLine
+    line,
+    SvgLine
 );
 factory!(
     /// Create a new [`SvgPolyline`] element (`<polyline>`).
-    polyline, SvgPolyline
+    polyline,
+    SvgPolyline
 );
 factory!(
     /// Create a new [`SvgPolygon`] element (`<polygon>`).
-    polygon, SvgPolygon
+    polygon,
+    SvgPolygon
 );
 factory!(
     /// Create a new [`SvgRect`] element (`<rect>`).
-    rect, SvgRect
+    rect,
+    SvgRect
 );
 factory!(
     /// Create a new [`SvgPath`] element (`<path>`).
-    path, SvgPath
+    path,
+    SvgPath
 );
 
 #[cfg(test)]

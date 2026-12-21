@@ -201,25 +201,30 @@ This is a boolean attribute. In HTML, presence is sufficient; the value is conve
 
 factory!(
     /// Create a new [`HtmlSelect`] element (`<select>`).
-    select, HtmlSelect
+    select,
+    HtmlSelect
 );
 
 factory!(
     /// Create a new [`HtmlDatalist`] element (`<datalist>`).
-    datalist, HtmlDatalist
+    datalist,
+    HtmlDatalist
 );
 
 factory!(
     /// Create a new [`HtmlOptgroup`] element (`<optgroup>`).
-    optgroup, HtmlOptgroup
+    optgroup,
+    HtmlOptgroup
 );
 
 factory!(
     /// Create a new [`HtmlOption`] element (`<option>`).
-    option, HtmlOption
+    option,
+    HtmlOption
 );
 
 factory!(
     /// Create a new [`HtmlTextarea`] element (`<textarea>`).
-    textarea, HtmlTextarea
+    textarea,
+    HtmlTextarea
 );

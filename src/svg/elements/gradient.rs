@@ -86,15 +86,18 @@ between map interpolations."#
 
 factory!(
     /// Create a new [`SvgLinearGradient`] element (`<linearGradient>`).
-    linear_gradient, SvgLinearGradient
+    linear_gradient,
+    SvgLinearGradient
 );
 factory!(
     /// Create a new [`SvgRadialGradient`] element (`<radialGradient>`).
-    radial_gradient, SvgRadialGradient
+    radial_gradient,
+    SvgRadialGradient
 );
 factory!(
     /// Create a new [`SvgStop`] element (`<stop>`).
-    stop, SvgStop
+    stop,
+    SvgStop
 );
 
 #[cfg(test)]

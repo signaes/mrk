@@ -31,5 +31,6 @@ One of `userSpaceOnUse` (default) or `objectBoundingBox`."#
 
 factory!(
     /// Create a new [`SvgFilter`] element (`<filter>`).
-    filter, SvgFilter
+    filter,
+    SvgFilter
 );

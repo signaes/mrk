@@ -25,19 +25,23 @@ define_svg_element!(
 
 factory!(
     /// Create a new [`SvgTitle`] element (`<title>`).
-    title, SvgTitle
+    title,
+    SvgTitle
 );
 factory!(
     /// Create a new [`SvgDesc`] element (`<desc>`).
-    desc, SvgDesc
+    desc,
+    SvgDesc
 );
 factory!(
     /// Create a new [`SvgMetadata`] element (`<metadata>`).
-    metadata, SvgMetadata
+    metadata,
+    SvgMetadata
 );
 factory!(
     /// Create a new [`SvgForeignObject`] element (`<foreignObject>`).
-    foreign_object, SvgForeignObject
+    foreign_object,
+    SvgForeignObject
 );
 
 #[cfg(test)]

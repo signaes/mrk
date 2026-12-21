@@ -35,7 +35,8 @@ One of `userSpaceOnUse` (default) or `objectBoundingBox`."#
 
 factory!(
     /// Create a new [`SvgPattern`] element (`<pattern>`).
-    pattern, SvgPattern
+    pattern,
+    SvgPattern
 );
 
 #[cfg(test)]

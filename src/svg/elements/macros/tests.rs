@@ -11,7 +11,8 @@ super::define_svg_element!(
 super::define_svg_element!(TestSvgNoAttrs, "svg");
 factory!(
     /// Test factory.
-    test_circle, TestCircle
+    test_circle,
+    TestCircle
 );
 
 #[test]

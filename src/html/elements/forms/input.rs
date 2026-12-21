@@ -337,10 +337,12 @@ This is a boolean attribute. In HTML, presence is sufficient; the value is conve
 
 factory!(
     /// Create a new [`HtmlInput`] element (`<input>`).
-    input, HtmlInput
+    input,
+    HtmlInput
 );
 
 factory!(
     /// Create a new [`HtmlButton`] element (`<button>`).
-    button, HtmlButton
+    button,
+    HtmlButton
 );

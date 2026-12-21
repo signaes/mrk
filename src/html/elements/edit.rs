@@ -39,11 +39,13 @@ Machine-readable; rendered text is what the user sees."#
 
 factory!(
     /// Create a new [`HtmlIns`] element (`<ins>`).
-    ins, HtmlIns
+    ins,
+    HtmlIns
 );
 factory!(
     /// Create a new [`HtmlDel`] element (`<del>`).
-    del, HtmlDel
+    del,
+    HtmlDel
 );
 
 #[cfg(test)]

@@ -30,7 +30,8 @@ super::add_bool_methods!(
 );
 factory!(
     /// Test factory.
-    test_div, TestDiv
+    test_div,
+    TestDiv
 );
 
 #[test]

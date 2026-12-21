@@ -65,20 +65,24 @@ define_svg_element!(
 
 factory!(
     /// Create a new [`SvgFeFuncA`] element (`<feFuncA>`).
-    fe_func_a, SvgFeFuncA
+    fe_func_a,
+    SvgFeFuncA
 );
 
 factory!(
     /// Create a new [`SvgFeFuncR`] element (`<feFuncR>`).
-    fe_func_r, SvgFeFuncR
+    fe_func_r,
+    SvgFeFuncR
 );
 
 factory!(
     /// Create a new [`SvgFeFuncG`] element (`<feFuncG>`).
-    fe_func_g, SvgFeFuncG
+    fe_func_g,
+    SvgFeFuncG
 );
 
 factory!(
     /// Create a new [`SvgFeFuncB`] element (`<feFuncB>`).
-    fe_func_b, SvgFeFuncB
+    fe_func_b,
+    SvgFeFuncB
 );

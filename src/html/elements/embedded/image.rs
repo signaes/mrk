@@ -169,15 +169,18 @@ This is a boolean attribute. In HTML, presence is sufficient; the value is conve
 
 factory!(
     /// Create a new [`HtmlPicture`] element (`<picture>`).
-    picture, HtmlPicture
+    picture,
+    HtmlPicture
 );
 
 factory!(
     /// Create a new [`HtmlSource`] element (`<source>`).
-    source, HtmlSource
+    source,
+    HtmlSource
 );
 
 factory!(
     /// Create a new [`HtmlImg`] element (`<img>`).
-    img, HtmlImg
+    img,
+    HtmlImg
 );

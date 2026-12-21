@@ -167,119 +167,148 @@ define_html_element!(HtmlWbr, "wbr", aria_hidden_only);
 
 factory!(
     /// Create a new [`HtmlA`] element (`<a>`).
-    a, HtmlA
+    a,
+    HtmlA
 );
 factory!(
     /// Create a new [`HtmlEm`] element (`<em>`).
-    em, HtmlEm
+    em,
+    HtmlEm
 );
 factory!(
     /// Create a new [`HtmlStrong`] element (`<strong>`).
-    strong, HtmlStrong
+    strong,
+    HtmlStrong
 );
 factory!(
     /// Create a new [`HtmlSmall`] element (`<small>`).
-    small, HtmlSmall
+    small,
+    HtmlSmall
 );
 factory!(
     /// Create a new [`HtmlS`] element (`<s>`).
-    s, HtmlS
+    s,
+    HtmlS
 );
 factory!(
     /// Create a new [`HtmlCite`] element (`<cite>`).
-    cite, HtmlCite
+    cite,
+    HtmlCite
 );
 factory!(
     /// Create a new [`HtmlQ`] element (`<q>`).
-    q, HtmlQ
+    q,
+    HtmlQ
 );
 factory!(
     /// Create a new [`HtmlDfn`] element (`<dfn>`).
-    dfn, HtmlDfn
+    dfn,
+    HtmlDfn
 );
 factory!(
     /// Create a new [`HtmlAbbr`] element (`<abbr>`).
-    abbr, HtmlAbbr
+    abbr,
+    HtmlAbbr
 );
 factory!(
     /// Create a new [`HtmlRuby`] element (`<ruby>`).
-    ruby, HtmlRuby
+    ruby,
+    HtmlRuby
 );
 factory!(
     /// Create a new [`HtmlRt`] element (`<rt>`).
-    rt, HtmlRt
+    rt,
+    HtmlRt
 );
 factory!(
     /// Create a new [`HtmlRp`] element (`<rp>`).
-    rp, HtmlRp
+    rp,
+    HtmlRp
 );
 factory!(
     /// Create a new [`HtmlData`] element (`<data>`).
-    data, HtmlData
+    data,
+    HtmlData
 );
 factory!(
     /// Create a new [`HtmlTime`] element (`<time>`).
-    time, HtmlTime
+    time,
+    HtmlTime
 );
 factory!(
     /// Create a new [`HtmlCode`] element (`<code>`).
-    code, HtmlCode
+    code,
+    HtmlCode
 );
 factory!(
     /// Create a new [`HtmlVar`] element (`<var>`).
-    var, HtmlVar
+    var,
+    HtmlVar
 );
 factory!(
     /// Create a new [`HtmlSamp`] element (`<samp>`).
-    samp, HtmlSamp
+    samp,
+    HtmlSamp
 );
 factory!(
     /// Create a new [`HtmlKbd`] element (`<kbd>`).
-    kbd, HtmlKbd
+    kbd,
+    HtmlKbd
 );
 factory!(
     /// Create a new [`HtmlSub`] element (`<sub>`).
-    sub, HtmlSub
+    sub,
+    HtmlSub
 );
 factory!(
     /// Create a new [`HtmlSup`] element (`<sup>`).
-    sup, HtmlSup
+    sup,
+    HtmlSup
 );
 factory!(
     /// Create a new [`HtmlI`] element (`<i>`).
-    i, HtmlI
+    i,
+    HtmlI
 );
 factory!(
     /// Create a new [`HtmlB`] element (`<b>`).
-    b, HtmlB
+    b,
+    HtmlB
 );
 factory!(
     /// Create a new [`HtmlU`] element (`<u>`).
-    u, HtmlU
+    u,
+    HtmlU
 );
 factory!(
     /// Create a new [`HtmlMark`] element (`<mark>`).
-    mark, HtmlMark
+    mark,
+    HtmlMark
 );
 factory!(
     /// Create a new [`HtmlBdi`] element (`<bdi>`).
-    bdi, HtmlBdi
+    bdi,
+    HtmlBdi
 );
 factory!(
     /// Create a new [`HtmlBdo`] element (`<bdo>`).
-    bdo, HtmlBdo
+    bdo,
+    HtmlBdo
 );
 factory!(
     /// Create a new [`HtmlSpan`] element (`<span>`).
-    span, HtmlSpan
+    span,
+    HtmlSpan
 );
 factory!(
     /// Create a new [`HtmlBr`] element (`<br>`).
-    br, HtmlBr
+    br,
+    HtmlBr
 );
 factory!(
     /// Create a new [`HtmlWbr`] element (`<wbr>`).
-    wbr, HtmlWbr
+    wbr,
+    HtmlWbr
 );
 
 #[cfg(test)]

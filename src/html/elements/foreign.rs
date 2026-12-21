@@ -51,11 +51,13 @@ Legacy attribute; was required in SVG 1.1 to identify the version of the SVG lan
 
 factory!(
     /// Create a new [`HtmlMath`] element (`<math>`).
-    math, HtmlMath
+    math,
+    HtmlMath
 );
 factory!(
     /// Create a new [`HtmlSvg`] element (`<svg>`).
-    svg, HtmlSvg
+    svg,
+    HtmlSvg
 );
 
 #[cfg(test)]

@@ -207,15 +207,18 @@ Allows `<object>` to participate in form submission even when not nested inside 
 
 factory!(
     /// Create a new [`HtmlIframe`] element (`<iframe>`).
-    iframe, HtmlIframe
+    iframe,
+    HtmlIframe
 );
 
 factory!(
     /// Create a new [`HtmlEmbed`] element (`<embed>`).
-    embed, HtmlEmbed
+    embed,
+    HtmlEmbed
 );
 
 factory!(
     /// Create a new [`HtmlObject`] element (`<object>`).
-    object, HtmlObject
+    object,
+    HtmlObject
 );

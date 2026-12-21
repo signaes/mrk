@@ -159,50 +159,60 @@ One of `stitch` (default) or `noStitch`."#
 
 factory!(
     /// Create a new [`SvgFeDisplacementMap`] element (`<feDisplacementMap>`).
-    fe_displacement_map, SvgFeDisplacementMap
+    fe_displacement_map,
+    SvgFeDisplacementMap
 );
 
 factory!(
     /// Create a new [`SvgFeFlood`] element (`<feFlood>`).
-    fe_flood, SvgFeFlood
+    fe_flood,
+    SvgFeFlood
 );
 
 factory!(
     /// Create a new [`SvgFeGaussianBlur`] element (`<feGaussianBlur>`).
-    fe_gaussian_blur, SvgFeGaussianBlur
+    fe_gaussian_blur,
+    SvgFeGaussianBlur
 );
 
 factory!(
     /// Create a new [`SvgFeImage`] element (`<feImage>`).
-    fe_image, SvgFeImage
+    fe_image,
+    SvgFeImage
 );
 
 factory!(
     /// Create a new [`SvgFeMerge`] element (`<feMerge>`).
-    fe_merge, SvgFeMerge
+    fe_merge,
+    SvgFeMerge
 );
 
 factory!(
     /// Create a new [`SvgFeMergeNode`] element (`<feMergeNode>`).
-    fe_merge_node, SvgFeMergeNode
+    fe_merge_node,
+    SvgFeMergeNode
 );
 
 factory!(
     /// Create a new [`SvgFeMorphology`] element (`<feMorphology>`).
-    fe_morphology, SvgFeMorphology
+    fe_morphology,
+    SvgFeMorphology
 );
 
 factory!(
     /// Create a new [`SvgFeOffset`] element (`<feOffset>`).
-    fe_offset, SvgFeOffset
+    fe_offset,
+    SvgFeOffset
 );
 
 factory!(
     /// Create a new [`SvgFeTile`] element (`<feTile>`).
-    fe_tile, SvgFeTile
+    fe_tile,
+    SvgFeTile
 );
 
 factory!(
     /// Create a new [`SvgFeTurbulence`] element (`<feTurbulence>`).
-    fe_turbulence, SvgFeTurbulence
+    fe_turbulence,
+    SvgFeTurbulence
 );

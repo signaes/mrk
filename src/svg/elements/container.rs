@@ -183,37 +183,45 @@ Either `auto` (rotate to follow path direction) or `auto-start-reverse`
 
 factory!(
     /// Create a new [`SvgSvg`] element (`<svg>`).
-    svg, SvgSvg
+    svg,
+    SvgSvg
 );
 factory!(
     /// Create a new [`SvgG`] element (`<g>`).
-    g, SvgG
+    g,
+    SvgG
 );
 factory!(
     /// Create a new [`SvgDefs`] element (`<defs>`).
-    defs, SvgDefs
+    defs,
+    SvgDefs
 );
 factory!(
     /// Create a new [`SvgSymbol`] element (`<symbol>`).
-    symbol, SvgSymbol
+    symbol,
+    SvgSymbol
 );
 factory!(
     /// Create a new [`SvgUse`] element (`<use>`).
     ///
     /// Note: `use` is a Rust keyword; the factory is renamed to `use_`.
-    use_, SvgUse
+    use_,
+    SvgUse
 );
 factory!(
     /// Create a new [`SvgA`] element (`<a>`).
-    a, SvgA
+    a,
+    SvgA
 );
 factory!(
     /// Create a new [`SvgSwitch`] element (`<switch>`).
-    switch, SvgSwitch
+    switch,
+    SvgSwitch
 );
 factory!(
     /// Create a new [`SvgMarker`] element (`<marker>`).
-    marker, SvgMarker
+    marker,
+    SvgMarker
 );
 
 #[cfg(test)]

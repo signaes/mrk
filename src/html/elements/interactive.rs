@@ -144,35 +144,43 @@ Slots with a `name` attribute match elements with a `slot` attribute of the same
 
 factory!(
     /// Create a new [`HtmlCanvas`] element (`<canvas>`).
-    canvas, HtmlCanvas
+    canvas,
+    HtmlCanvas
 );
 factory!(
     /// Create a new [`HtmlDetails`] element (`<details>`).
-    details, HtmlDetails
+    details,
+    HtmlDetails
 );
 factory!(
     /// Create a new [`HtmlSummary`] element (`<summary>`).
-    summary, HtmlSummary
+    summary,
+    HtmlSummary
 );
 factory!(
     /// Create a new [`HtmlDialog`] element (`<dialog>`).
-    dialog, HtmlDialog
+    dialog,
+    HtmlDialog
 );
 factory!(
     /// Create a new [`HtmlScript`] element (`<script>`).
-    script, HtmlScript
+    script,
+    HtmlScript
 );
 factory!(
     /// Create a new [`HtmlNoscript`] element (`<noscript>`).
-    noscript, HtmlNoscript
+    noscript,
+    HtmlNoscript
 );
 factory!(
     /// Create a new [`HtmlTemplate`] element (`<template>`).
-    template, HtmlTemplate
+    template,
+    HtmlTemplate
 );
 factory!(
     /// Create a new [`HtmlSlot`] element (`<slot>`).
-    slot, HtmlSlot
+    slot,
+    HtmlSlot
 );
 
 #[cfg(test)]

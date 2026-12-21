@@ -101,15 +101,18 @@ One of `left` (default) or `right`."#
 
 factory!(
     /// Create a new [`SvgText`] element (`<text>`).
-    text, SvgText
+    text,
+    SvgText
 );
 factory!(
     /// Create a new [`SvgTspan`] element (`<tspan>`).
-    tspan, SvgTspan
+    tspan,
+    SvgTspan
 );
 factory!(
     /// Create a new [`SvgTextPath`] element (`<textPath>`).
-    text_path, SvgTextPath
+    text_path,
+    SvgTextPath
 );
 
 #[cfg(test)]

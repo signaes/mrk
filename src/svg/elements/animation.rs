@@ -167,19 +167,23 @@ define_svg_element!(
 
 factory!(
     /// Create a new [`SvgAnimate`] element (`<animate>`).
-    animate, SvgAnimate
+    animate,
+    SvgAnimate
 );
 factory!(
     /// Create a new [`SvgSet`] element (`<set>`).
-    set, SvgSet
+    set,
+    SvgSet
 );
 factory!(
     /// Create a new [`SvgAnimateTransform`] element (`<animateTransform>`).
-    animate_transform, SvgAnimateTransform
+    animate_transform,
+    SvgAnimateTransform
 );
 factory!(
     /// Create a new [`SvgAnimateMotion`] element (`<animateMotion>`).
-    animate_motion, SvgAnimateMotion
+    animate_motion,
+    SvgAnimateMotion
 );
 
 #[cfg(test)]
